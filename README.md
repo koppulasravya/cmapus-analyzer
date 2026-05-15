@@ -1,0 +1,1 @@
+An AI-powered student career prediction system that analyzes CGPA, technical skills, communication level, and resume data to predict suitable companies and job roles. The platform provides personalized career guidance, skill gap analysis, and placement forecasting using Gemini AI, helping students understand their strengths and improve their placement opportunities.
